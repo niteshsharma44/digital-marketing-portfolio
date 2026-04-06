@@ -3,7 +3,7 @@ import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-card border-t border-border pt-16 pb-8">
+    <footer className="px-[10px] bg-card border-t border-border pt-16 pb-8">
       <div className="container-narrow">
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           {/* Brand */}

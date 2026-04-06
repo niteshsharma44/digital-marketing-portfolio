@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden min-h-[90vh] flex items-center">
+    <section className="relative px-[10px] overflow-hidden min-h-[90vh] flex items-center">
       {/* Animated background */}
       <div className="absolute inset-0 bg-background">
         <div className="absolute inset-0" style={{

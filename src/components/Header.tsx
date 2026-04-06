@@ -63,7 +63,7 @@ const Header = () => {
 
       {/* Main nav */}
       <header
-        className={`sticky top-0 z-50 transition-all duration-500 ${
+        className={`sticky px-[10px] top-0 z-50 transition-all duration-500 ${
           scrolled
             ? "bg-background/80 backdrop-blur-xl shadow-lg shadow-primary/5 border-b border-border/50"
             : "bg-background border-b border-transparent"
